@@ -8,7 +8,7 @@ This portfolio highlights my journey as an aspiring Data Analyst through real-wo
 
 🔗 Portfolio:https://karlos302005.github.io/Shourya-Bhanot---Data-Analyst-Portfolio-github.io/
 
-🔗 GitHub Repository:
+🔗 GitHub Repository:https://github.com/karlos302005/Shourya-Bhanot---Data-Analyst-Portfolio-github.io
 
 ✨ Features
 
